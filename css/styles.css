@@ -1,0 +1,52 @@
+h3{
+    color: yellow;
+    background-color: black;
+    font-size: 30px;
+}
+
+p{
+    background-color: black;
+    color: white;
+    font-size: 30px;
+}
+
+.head2{
+    color: green;
+    background-color: lightblue;
+}
+
+.head_two{
+    color: blueviolet;
+    background-color: yellow;
+    font-size: 50px;
+}
+
+.head_2{
+    background-color: pink;
+}
+
+#abc{
+    color: red;
+    font-size: 30px;
+}
+
+#xyz{
+    color: burlywood;
+    background-color:yellow ;
+    font-size: 25px;
+}
+
+#lmn{
+    color: coral;
+    font-size: 15px;
+    /* background-color: yellow; */
+
+}
+
+.lorem1{
+    font-size: 50px;
+}
+
+.lorem2{
+    color: rebeccapurple;
+}
